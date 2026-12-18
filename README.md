@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Aaditi Singhal 👋</h1>
 
 <p align="center">
-  <b>Software & AI Engineer</b> · CS @ Georgia State University (Presidential Scholar, 4.24 GPA) · Two-time founding engineer
+  <b>Software & AI Engineer</b> · CS @ Georgia State University (Presidential Scholar (full ride, 4.24 GPA) · Two-time founding engineer
   <br/>
   I build AI systems that handle real money and real workflows — with deterministic checks around the LLM so it can't quietly get things wrong.
 </p>
@@ -50,13 +50,6 @@
 **AI:** Claude · Gemini · LLM tool calling · multi-agent systems · RAG · AI evals<br/>
 **Data & Infra:** PostgreSQL · Docker · GCP (Cloud Run, Cloud SQL) · Vercel · Git · Linux<br/>
 **Testing & CI:** Vitest · pytest · Playwright · GitHub Actions
-
----
-
-## 🎓 Education
-
-**Georgia State University, Honors College** — B.S. Computer Science · GPA 4.24 · *Expected May 2028*<br/>
-Presidential Scholar (full ride, one of 10 university-wide) · President's List
 
 ---
 
